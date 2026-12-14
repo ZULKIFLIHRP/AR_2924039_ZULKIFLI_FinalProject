@@ -5,10 +5,13 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/UAS_Motherboard.unity
+    guid: 9b17699dcc04113469a721dea9d5b300
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Pertemuan07_ARSetup.unity
     guid: f691ee34fcb26ab4fbb0dd02f2819b1e
   m_configObjects:

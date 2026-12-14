@@ -18,12 +18,12 @@ MonoBehaviour:
     m_Storage: []
   m_Images:
   - m_SerializedGuid:
-      m_GuidLow: 5283920505517916631
-      m_GuidHigh: 16814443279195976893
+      m_GuidLow: 5595441806291735218
+      m_GuidHigh: 12170630720862134657
     m_SerializedTextureGuid:
-      m_GuidLow: 11521409315139684404
-      m_GuidHigh: 15299798478964241864
-    m_Size: {x: 0.100068726, y: 0.16}
+      m_GuidLow: 9206485258069770629
+      m_GuidHigh: 5427672588181533418
+    m_Size: {x: 0.15, y: 0.08440515}
     m_SpecifySize: 1
-    m_Name: Marker_FinalProject
+    m_Name: Motherboard
     m_Texture: {fileID: 0}

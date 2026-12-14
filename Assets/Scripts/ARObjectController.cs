@@ -94,6 +94,7 @@ public class ARObjectController : MonoBehaviour
     {
         if (audioSource != null)
         {
+            audioSource.Stop();
             audioSource.Play();
         }
     }
